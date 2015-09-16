@@ -14,14 +14,14 @@ Some additional devices such as ADC or DAC only variants may also be supportable
 
 |  Product  | Subsystem | kernel.org from | Notes
 | :---------| :-------- | :-------------- | :-----------------------------
-| [CS35L32](http://www.cirrus.com/en/products/cs35l32.html) | Audio
-| [CS4265](http://www.cirrus.com/en/products/cs4265.html) | Audio 
-| [CS4270](http://www.cirrus.com/en/products/cs4270.html) | Audio
-| [CS4271](http://www.cirrus.com/en/products/cs4271.html) | Audio
-| [CS42L51](http://www.cirrus.com/en/products/cs42l51.html) | Audio
-| [CS42L52](http://www.cirrus.com/en/products/cs42l52.html) | Audio
-| [CS42L56](http://www.cirrus.com/en/products/cs42l56.html) | Audio
-| [CS42L73](http://www.cirrus.com/en/products/cs42l73.html) | Audio
+| [CS35L32](http://www.cirrus.com/en/products/cs35l32.html) | Audio | 3.18 |
+| [CS4265](http://www.cirrus.com/en/products/cs4265.html) | Audio | 3.17 |
+| [CS4270](http://www.cirrus.com/en/products/cs4270.html) | Audio | 2.6.24 |
+| [CS4271](http://www.cirrus.com/en/products/cs4271.html) | Audio | 2.6.39 |
+| [CS42L51](http://www.cirrus.com/en/products/cs42l51.html) | Audio | 2.6.36 |
+| [CS42L52](http://www.cirrus.com/en/products/cs42l52.html) | Audio | 3.5 |
+| [CS42L56](http://www.cirrus.com/en/products/cs42l56.html) | Audio | 3.16 |
+| [CS42L73](http://www.cirrus.com/en/products/cs42l73.html) | Audio | 3.3 |
 | [WM1811](https://www.cirrus.com/en/products/wm1811.html) | Audio | 3.2 | Register compatible with WM8994, supported by same driver
 |[WM2000](http://www.cirrus.com/en/products/eol/detail/EOL386.html) | Audio | 2.6.34 |
 | [WM2200](http://www.cirrus.com/en/products/eol/detail/EOL387.html) | Audio | 3.4 |
