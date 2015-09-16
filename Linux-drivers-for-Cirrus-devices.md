@@ -2,7 +2,7 @@ Cirrus provides Linux drivers for a wide range of its products in Linux and work
 
 The latest versions of our drivers are available from this web site, please see below for details.
 
-##Audio CODECs
+##Audio CODECs and AMPs
 The audio functionality of our devices is supported by the ASoC framework within [ALSA](http://alsa-project.org/). Older Wolfson devices are fully merged into the Linux kernel and are community-maintained.
 
 Updates and drivers not yet merged into the standard Linux kernel are available from our ASoC repository. We provide these based on Linux v3.4 and v3.10 kernels.
@@ -41,6 +41,31 @@ Some additional devices such as ADC or DAC only variants may also be supportable
 | [WM8580](http://www.cirrus.com/en/products/wm8580.html) | Audio | 2.6.28
 | WM8711 | Audio | 2.6.33
 | [WM8727](http://www.cirrus.com/en/products/eol/detail/EOL364.html) | Audio | 2.6.33
+| [WM8728](http://www.cirrus.com/en/products/eol/detail/EOL365.html) | Audio | 2.6.33
+| [WM8731](http://www.cirrus.com/en/products/wm8731.html) | Audio | 2.6.21
+| [WM8737](https://www.cirrus.com/en/products/wm8737.html) | Audio | 2.6.38
+| [WM8741](http://www.cirrus.com/en/products/wm8741.html) | Audio | 2.6.36
+| [WM8750](http://www.cirrus.com/en/products/wm8750.html) | Audio | 2.6.21
+| [WM8753](http://www.cirrus.com/en/products/wm8753.html) | Audio | 2.6.22
+| [WM8770](http://www.cirrus.com/en/products/wm8770.html) | Audio | 2.6.38
+| [WM8775](http://www.cirrus.com/en/products/wm8775.html) | Audio | 3.4 | Software compatible with WM8776, explicit support was added in version 3.4 but any version of the WM8776 driver can control this part
+| [WM8776](http://www.cirrus.com/en/products/wm8776.html) | Audio | 2.6.32
+| [WM8804](https://www.cirrus.com/en/products/wm8804.html) | Audio | 2.6.37
+| WM8900 | Audio | 2.6.28
+| [WM8903](http://www.cirrus.com/en/products/wm8903.html) | Audio | 2.6.28
+| [WM8904](http://www.cirrus.com/en/products/wm8904.html) | Audio | 2.6.34
+| [WM8912](http://www.cirrus.com/en/products/wm8912.html) | Audio | 2.6.34 | Register compatible with WM8904, driver is in wm8904.c with 8912-specific updates
+| [WM8940](http://www.cirrus.com/en/products/wm8940.html) | Audio | 2.6.31
+| [WM8955](http://www.cirrus.com/en/products/eol/detail/EOL406.html) | Audio | 2.6.34
+| [WM8958](http://www.cirrus.com/en/products/wm8958.html) | Audio | 2.6.38
+| [WM8960](http://www.cirrus.com/en/products/wm8960.html) | Audio | 2.6.31
+| WM8961 | Audio | 2.6.32
+| [WM8962](http://www.cirrus.com/en/products/wm8962-62b.html) | Audio | 2.6.37
+| WM8971 | Audio | 2.6.28
+| [WM8974](http://www.cirrus.com/en/products/wm8974.html) | Audio | 2.6.32
+| [WM8978](http://www.cirrus.com/en/products/wm8978.html) | Audio | 2.6.34
+
+
 
 
 
