@@ -34,5 +34,6 @@ Some additional devices such as ADC or DAC only variants may also be supportable
 | WM8280 | Audio | - | Latest unmerged updates available against v3.4 and v3.10. See florida.c & h |
 | [WM8281](https://www.cirrus.com/en/products/wm8281.html) | Audio | - | Latest unmerged updates available against v3.4 and v3.10. See florida.c & h|
 | WM8285 | Audio | - | Latest unmerged updates available against v3.4 and v3.10. See clearwater.c & h |
+| [WM8998](http://www.cirrus.com/en/products/wm8998.html) | Audio | - | Latest unmerged updates available against v3.4 and v3.10. See vegas.c & h |
 
 
