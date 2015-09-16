@@ -26,6 +26,7 @@ Some additional devices such as ADC or DAC only variants may also be supportable
 | [CS42888](http://www.cirrus.com/en/products/cs42888.html) | Audio | 3.15 | Supported by cs42xx8.c & .h |
 | [CS4349](http://www.cirrus.com/en/products/cs4349.html) | Audio | 4.3 |
 | [CS47L24](http://www.cirrus.com/en/products/cs42l73.html) | Audio | - | Latest unmerged updates available against v3.4 and v3.10. See largo.c & h |
+| CS47L35 | Audio | - | Latest unmerged updates available against v3.14. See marley.c & h |
 | [WM1811](https://www.cirrus.com/en/products/wm1811.html) | Audio | 3.2 | Register compatible with WM8994, supported by same driver
 |[WM2000](http://www.cirrus.com/en/products/eol/detail/EOL386.html) | Audio | 2.6.34 |
 | [WM2200](http://www.cirrus.com/en/products/eol/detail/EOL387.html) | Audio | 3.4 |
