@@ -11,3 +11,5 @@ For available Cirrus Logic products, datasheets and sales contacts see [[http://
 ####Linux drivers for Wolfson Microelectronic audio codecs
 * WM5102, WM8280, WM8281, WM8997, WM8998: [[Cirrus Logic Arizona drivers]]
 
+####Linux drivers for Wolfson Microelectronics audio hubs
+* [[Wolfson Microelectronics audio hubs and PMICs]]
