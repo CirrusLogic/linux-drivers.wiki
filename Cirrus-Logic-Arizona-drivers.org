@@ -8,6 +8,7 @@ Backport branch names are in the format vX.Y-arizona, where X.Y is the base Linu
 |v3.4-arizona|Maintenance only|
 |v3.10-arizona|Active|
 |v3.14-arizona|Inactive, obsolescent, no plans to continue support|
+|v3.18-arizona|Active|
 
 *** Supported codecs
 |Codec|Supported in mainline Linux from|backport versions|
