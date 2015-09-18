@@ -13,3 +13,6 @@ For available Cirrus Logic products, datasheets and sales contacts see [[http://
 
 ####Linux drivers for Wolfson Microelectronics audio hubs
 * [[Wolfson Microelectronics audio hubs and PMICs]]
+
+####Linux drivers for Wolfson Microelectronics PMICs
+* [[Wolfson Microelectronics audio hubs and PMICs]]
