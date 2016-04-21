@@ -17,6 +17,5 @@ Codec | Supported in mainline Linux from | Supported on backport branches
 [WM5102](http://www.cirrus.com/en/products/wm5102.html)|3.6|__v3.18-arizona__<br>__v3.10-arizona__<br>v3.4-arizona
 WM8280|4.1 (use wm5110 driver)|__v3.18-arizona__<br>__v3.10-arizona__<br>v3.4-arizona
 [WM8281](http://www.cirrus.com/en/products/wm8281.html)|4.1 (use wm5110 driver)|__v3.18-arizona__<br>__v3.10-arizona__<br>v3.4-arizona
-WM8997|3.12|__v3.18-arizona__<br>__v3.10-arizona__<br>v3.4-arizona
 [WM8998](http://www.cirrus.com/en/products/wm8998.html)|4.4|__v3.18-arizona__<br>__v3.10-arizona__<br>v3.4-arizona
 CS47L24|4.5|__v3.18-arizona__<br>__v3.10-arizona__<br>v3.4-arizona
