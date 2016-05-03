@@ -5,6 +5,9 @@ Cirrus Logic provides Linux drivers for a wide range of its products in Linux an
 For available Cirrus Logic products, datasheets and sales contacts see [[http://www.cirrus.com/]]
 
 ##What are you looking for?
+####Linux drivers for Cirrus Logic CS47L35, L85, L90 Smart Codecs
+* [[Cirrus Logic Madera drivers]]
+
 ####Linux drivers for Cirrus Logic CS47L24 Smart Codec
 * [[Cirrus Logic Arizona drivers]]
 
