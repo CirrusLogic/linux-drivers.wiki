@@ -17,4 +17,4 @@ Codec | Supported in mainline Linux from | Supported on backport branches
 :------ | :--------- | :-----------------
 CS47L35| - |v4.4-madera v3.18-madera
 CS47L85| - |v4.4-madera v3.18-madera
-CS47L90| - |v4.4-madera v3.18-madera
+[CS47L90](http://www.cirrus.com/en/products/pro/detail/P1412.html)| - |v4.4-madera v3.18-madera
