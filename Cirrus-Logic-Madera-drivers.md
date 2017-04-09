@@ -1,4 +1,4 @@
-Drivers for the Cirrus Logic CS47Lxx Smart Codecs are supported by our "Madera" drivers (except the CS47L24 which is supported by the [[Cirrus Logic Arizona drivers]]).
+Drivers for the Cirrus Logic CS47L15/35/85/90 Smart Codecs are supported by our "Madera" drivers (except the CS47L24 which is supported by the [[Cirrus Logic Arizona drivers]]).
 
 We upstream all the driver support to the mainline Linux kernel but we also maintain backport branches to older kernel versions that are in very common use. The backport branches will also often contain the latest patches which may not have made it into the mainline Linux kernel yet.
 
