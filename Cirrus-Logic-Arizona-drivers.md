@@ -13,9 +13,9 @@ Backport branch names are in the format vX.Y-arizona, where X.Y is the base Linu
 
 Codec | Supported in mainline Linux from | Supported on backport branches
 :------ | :--------- | :-----------------
-[WM5102S](http://www.cirrus.com/en/products/wm5102s.html)|3.6|__v3.18-arizona__<br>v3.10-arizona
-[WM5102](http://www.cirrus.com/en/products/wm5102.html)|3.6|__v3.18-arizona__<br>v3.10-arizona
+[WM5102S](https://www.cirrus.com/products/wm5102s/)|3.6|__v3.18-arizona__<br>v3.10-arizona
+[WM5102](https://www.cirrus.com/products/wm5102/)|3.6|__v3.18-arizona__<br>v3.10-arizona
 WM8280|4.1 (use wm5110 driver)|__v3.18-arizona__<br>v3.10-arizona
-[WM8281](http://www.cirrus.com/en/products/wm8281.html)|4.1 (use wm5110 driver)|__v3.18-arizona__<br>v3.10-arizona
-[WM8998](http://www.cirrus.com/en/products/wm8998.html)|4.4|__v3.18-arizona__<br>v3.10-arizona
-CS47L24|4.5|__v3.18-arizona__<br>v3.10-arizona
+[WM8281](https://www.cirrus.com/products/wm8281/)|4.1 (use wm5110 driver)|__v3.18-arizona__<br>v3.10-arizona
+[WM8998](https://www.cirrus.com/products/wm8998/)|4.4|__v3.18-arizona__<br>v3.10-arizona
+[CS47L24](https://www.cirrus.com/products/cs47l24/)|4.5|__v3.18-arizona__<br>v3.10-arizona
