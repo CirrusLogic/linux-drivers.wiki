@@ -8,14 +8,15 @@ Backport branch names are in the format vX.Y-madera, where X.Y is the base Linux
 
 | Branch | Status
 | :------ | :------
+|v4.9-madera|Active
 |v4.4-madera|Active
-|v3.18-madera|Active
+|v3.18-madera|Maintenance
 
 ## Supported codecs
 
 Codec | Supported in mainline Linux from | Supported on backport branches
 :------ | :--------- | :-----------------
-[CS47L15](https://www.cirrus.com/products/cs47l15/)| - |v4.4-madera v3.18-madera
-[CS47L35](https://www.cirrus.com/products/cs47l35/)| - |v4.4-madera v3.18-madera
-CS47L85| - |v4.4-madera v3.18-madera
-[CS47L90](https://www.cirrus.com/products/cs47l90/)| - |v4.4-madera v3.18-madera
+[CS47L15](https://www.cirrus.com/products/cs47l15/)| - |v4.9-madera v4.4-madera v3.18-madera
+[CS47L35](https://www.cirrus.com/products/cs47l35/)| - |v4.9-madera v4.4-madera v3.18-madera
+CS47L85| - |v4.9-madera v4.4-madera v3.18-madera
+[CS47L90](https://www.cirrus.com/products/cs47l90/)| - |v4.9-madera v4.4-madera v3.18-madera
