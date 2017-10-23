@@ -5,7 +5,7 @@ Backport branch names are in the format vX.Y-arizona, where X.Y is the base Linu
 
 | Branch | Status
 | :------ | :------
-|__v3.18-arizona__|__Active__
+|__v3.18-arizona__|__Maintenance__
 |v3.10-arizona|Obsolete
 |v3.4-arizona|Obsolete
 
