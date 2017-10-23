@@ -5,18 +5,16 @@ Cirrus Logic provides Linux drivers for a wide range of its products in Linux an
 For available Cirrus Logic products, datasheets and sales contacts see [[http://www.cirrus.com/]]
 
 ## What are you looking for?
-#### Linux drivers for Cirrus Logic CS47L15, L35, L85, L90 Smart Codecs
-* [[Cirrus Logic Madera drivers]]
+#### Linux drivers for Cirrus Logic Smart Codecs
 
-#### Linux drivers for Cirrus Logic CS47L24 Smart Codec
-* [[Cirrus Logic Arizona drivers]]
+| Codec | Drivers
+| --- | ---
+|CS42L92<br>CS47L15<br>CS47L35<br>CS47L85<br>CS47L90|[[Cirrus Logic Madera drivers]]
+|CS47L24|[[Cirrus Logic Arizona drivers]]
+|WM5102<br>WM8280<br>WM8281<br>WM8998|[[Cirrus Logic Arizona drivers]]
 
 #### Linux drivers for Cirrus Logic amplifiers, DACs and codecs
 * [[Cirrus Logic amplifiers, DACs and codecs]]
-
-#### Linux drivers for ex-Wolfson Microelectronic audio codecs
-WM5102, WM8280, WM8281, WM8998:
-* [[Cirrus Logic Arizona drivers]]
 
 #### Linux drivers for Wolfson Microelectronics audio hubs
 * [[Wolfson Microelectronics audio hubs and PMICs]]
