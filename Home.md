@@ -9,6 +9,7 @@ For available Cirrus Logic products, datasheets and sales contacts see [[http://
 
 | Codec | Drivers
 | --- | ---
+|CS48L32|[[Cirrus Logic Tacna drivers]]
 |CS42L92<br>CS47L15<br>CS47L35<br>CS47L85<br>CS47L90<br>CS47L92|[[Cirrus Logic Madera drivers]]
 |CS47L24|[[Cirrus Logic Arizona drivers]]
 |WM5102<br>WM8280<br>WM8281<br>WM8998|[[Cirrus Logic Arizona drivers]]
