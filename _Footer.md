@@ -1,1 +1,1 @@
-Copyright 2015-2018 Cirrus Logic
+Copyright 2015-2019 Cirrus Logic
