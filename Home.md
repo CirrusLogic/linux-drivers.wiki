@@ -13,12 +13,3 @@ For available Cirrus Logic products, datasheets and sales contacts see [[http://
 |CS42L92<br>CS47L15<br>CS47L35<br>CS47L85<br>CS47L90<br>CS47L92|[[Cirrus Logic Madera drivers]]
 |CS47L24|[[Cirrus Logic Arizona drivers]]
 |WM5102<br>WM8280<br>WM8281<br>WM8998|[[Cirrus Logic Arizona drivers]]
-
-#### Linux drivers for Cirrus Logic amplifiers, DACs and codecs
-* [[Cirrus Logic amplifiers, DACs and codecs]]
-
-#### Linux drivers for Wolfson Microelectronics audio hubs
-* [[Wolfson Microelectronics audio hubs and PMICs]]
-
-#### Linux drivers for Wolfson Microelectronics PMICs
-* [[Wolfson Microelectronics audio hubs and PMICs]]
